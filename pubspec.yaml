@@ -1,0 +1,64 @@
+name: pokemon_apps
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0-290.4.beta
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/alakazam.png
+    - assets/images/blastoise.png
+    - assets/images/bulbasaur.png
+    - assets/images/charizard.png
+    - assets/images/dragonite.png
+    - assets/images/gengar.png
+    - assets/images/gyarados.png
+    - assets/images/pikachu.png
+    - assets/images/vaporeon.png
+    - assets/images/tyranitar.png
+    - assets/images/snorlax.png
+    - assets/images/machamp.png
+    - assets/images/lucario.png
+    - assets/images/jolteon.png
+    - assets/images/greninja.png
+    - assets/images/eevee.png
+    - assets/images/flareon.png
+    - assets/images/pokedex_logo.png
+
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Montserrat-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Montserrat-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Montserrat-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Montserrat-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Montserrat-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/Montserrat-Thin.ttf
+          weight: 100
